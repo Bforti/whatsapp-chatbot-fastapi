@@ -17,3 +17,13 @@ starlette==0.52.1
 typing-inspection==0.4.2
 typing_extensions==4.15.0
 uvicorn==0.40.0
+
+# Production dependencies
+gunicorn==21.2.0          # Servidor WSGI para producción
+psycopg2-binary==2.9.9    # Driver de PostgreSQL
+alembic==1.12.1           # Migraciones
+pydantic-settings==2.3.4  # Para manejar settings con .env
+
+# Testing
+pytest==8.0.0             # Tests unitarios
+pytest-cov==4.1.0         # Cobertura de tests

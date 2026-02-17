@@ -1,5 +1,29 @@
-venv/
+# Python
 __pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+ENV/
 .env
-*.pyc
+.env.local
+.env.production
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Tests
+.coverage
+htmlcov/
+.pytest_cache/
 .DS_Store
